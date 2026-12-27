@@ -1,0 +1,1 @@
+{"client_id":"https://cdn.jsdelivr.net/gh/charry9365/pool-widget-config@main/client.json","client_name":"Pool Widget","client_uri":"https://woolypooly.com/","redirect_uris":["https://woolypooly.com/es/blog/"],"grant_types":["authorization_code","refresh_token"],"response_types":["code"],"token_endpoint_auth_method":"none"}
